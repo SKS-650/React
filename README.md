@@ -20,6 +20,7 @@
 | 8 | 💅 [Styling](#8--styling) | CSS Modules, Tailwind, Styled Components, Emotion |
 | 9 | 🧪 [Testing](#9--testing) | Jest, React Testing Library, Vitest |
 | 10 | 🚀 [Advanced](#10--advanced) | Server Components, Suspense, Error Boundaries, TypeScript |
+| 🏗️ | 🔨 [Mini Projects](#-mini-projects) | Todo App, Weather App, Expense Tracker |
 
 ---
 
@@ -109,6 +110,21 @@ D:\React\
 │   └── 04-typescript-with-react.md
 │
 └── 📁 assets/                          ← Diagrams, images, references
+│
+└── 📁 miniprojects/
+    ├── 📄 README.md                    ← Projects overview
+    ├── 📁 01-todo-app/
+    │   ├── 01-overview.md
+    │   ├── 02-step-by-step.md
+    │   └── 03-concepts.md
+    ├── 📁 02-weather-app/
+    │   ├── 01-overview.md
+    │   ├── 02-step-by-step.md
+    │   └── 03-concepts.md
+    └── 📁 03-expense-tracker/
+        ├── 01-overview.md
+        ├── 02-step-by-step.md
+        └── 03-concepts.md
 ```
 
 ---
@@ -193,6 +209,7 @@ Week 3 ──▶ State Management + Routing
 Week 4 ──▶ Performance + Patterns
 Week 5 ──▶ Styling + Testing
 Week 6 ──▶ Advanced (TypeScript, Suspense, Server Components)
+Week 7 ──▶ Mini Projects (Todo → Weather → Expense Tracker)
 ```
 
 ---
@@ -361,6 +378,22 @@ npm start
 - Suspense & concurrent features
 - React Server Components (RSC)
 - TypeScript with React
+
+---
+
+### 🔨 Mini Projects
+> *Apply everything you've learned — three real projects, built from scratch.*
+
+| Project | Difficulty | Core Skill |
+|---------|-----------|-----------|
+| ✅ Todo App | 🟢 Beginner | useState, arrays, CRUD |
+| 🌤️ Weather App | 🟡 Beginner–Intermediate | useEffect, API fetch, async |
+| 💰 Expense Tracker | 🟠 Intermediate | useReducer, Context, derived state |
+
+Each project has:
+- An **overview** (what you'll build, features, file structure)
+- A **step-by-step build guide** (full working code)
+- A **concepts deep dive** (why things work the way they do)
 
 ---
 
