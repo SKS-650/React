@@ -9,6 +9,7 @@
 
 | # | Module | Topics Covered |
 |---|--------|----------------|
+| 0 | 🛠️ [Installation & Setup](#0--installation--setup) | Node.js, VS Code, Vite, DevTools — step by step |
 | 1 | 🏗️ [Foundations](#1--foundations) | What is React, JSX, Setup, Babel, Vite |
 | 2 | 🧱 [Core Concepts](#2--core-concepts) | Components, Props, State, Events, Lists, Forms |
 | 3 | 🪝 [Hooks](#3--hooks) | useState, useEffect, useRef, useContext, Custom Hooks |
@@ -41,6 +42,9 @@ This repo is a **self-contained React JS curriculum** — not documentation, not
 D:\React\
 │
 ├── 📄 README.md                        ← You are here
+│
+├── 📁 00-Installation-and-Setup/
+│   └── README.md                       ← 🌟 START HERE if brand new
 │
 ├── 📁 01-Foundations/
 │   ├── 01-what-is-react.md
@@ -112,6 +116,7 @@ D:\React\
 ## 🧭 How to Use This Repo
 
 ```
+📌 Brand new?    → Start at 00-Installation-and-Setup → 01-Foundations
 📌 Beginner?     → Start at 01-Foundations → 02-Core-Concepts → 03-Hooks
 📌 Intermediate? → Jump to 04-State-Management → 05-Routing → 06-Performance
 📌 Advanced?     → Go straight to 07-Patterns → 10-Advanced
@@ -181,6 +186,7 @@ D:\React\
 ## 📅 Suggested Study Plan
 
 ```
+Week 0 ──▶ Installation & Setup (do this first!)
 Week 1 ──▶ Foundations + Core Concepts
 Week 2 ──▶ Hooks (all 7 files)
 Week 3 ──▶ State Management + Routing
@@ -235,6 +241,22 @@ npm start
 ---
 
 ## 🏆 Module Details
+
+### 0 🛠️ Installation & Setup
+> *Everything you need to do before writing a single line of React.*
+
+- Install Node.js (with screenshots and checks)
+- Install VS Code + 3 essential extensions
+- Configure Prettier auto-format on save
+- Create a React app with Vite — step by step
+- Understand every file in the project
+- Run the dev server and see your app live
+- Install React DevTools browser extension
+- Write your very first component
+- 10 common errors and how to fix them
+- Full setup checklist
+
+---
 
 ### 1 🏗️ Foundations
 > *Everything before you write your first component.*
